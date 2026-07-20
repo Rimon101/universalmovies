@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="sitePageTitle">Profile - Universalmovies</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/pages/profile/profile.css">
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript"
+        src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+
+<body>
+    <div class="main-wrapper">
+        <div class="profile-header">
+            <div class="profile-pic-container" id="profilePicContainer">
+                <div class="logo-icon" id="defaultPic">👤</div>
+                <img id="profilePicPreview" src="" alt="Profile Picture" style="display: none;">
+                <div class="edit-overlay">Edit</div>
+                <input type="file" id="profilePicInput" accept="image/*" style="display: none;">
+            </div>
+            <h2 id="displayUsername">Loading...</h2>
+            <p id="displayEmail" style="opacity: 0.8; font-size: 14px;">loading...</p>
+        </div>
+
+        <div class="nav-menu">
+            <a href="edit-profile.html" class="menu-item">
+                <span class="menu-icon">👤</span>
+                <span class="menu-label">My Profile</span>
+                <span class="menu-chevron">&rsaquo;</span>
+            </a>
+            <a href="/history" class="menu-item">
+                <span class="menu-icon">📜</span>
+                <span class="menu-label">Transaction History</span>
+                <span class="menu-chevron">&rsaquo;</span>
+            </a>
+            <a href="/change-password" class="menu-item">
+                <span class="menu-icon">🔒</span>
+                <span class="menu-label">Change Password</span>
+                <span class="menu-chevron">&rsaquo;</span>
+            </a>
+            <div class="menu-item" onclick="document.querySelector('.goog-te-combo').focus();" style="cursor: pointer;">
+                <span class="menu-icon">🌐</span>
+                <span class="menu-label">Language</span>
+                <div id="google_translate_element"></div>
+                <span class="menu-chevron">&rsaquo;</span>
+            </div>
+            <a href="/service" class="menu-item">
+                <span class="menu-icon">🎧</span>
+                <span class="menu-label">Customer Service</span>
+                <span class="menu-chevron">&rsaquo;</span>
+            </a>
+        </div>
+
+        <div id="authStatusBtn" class="logout-btn" onclick="handleAuthAction()">Log Out</div>
+
+        <div class="bottom-nav">
+            <a href="/home" class="nav-item">
+                <span class="nav-icon">🏠</span><span class="nav-label">Home</span>
+            </a>
+            <a href="/tasks" class="nav-item">
+                <span class="nav-icon">📋</span><span class="nav-label">Order</span>
+            </a>
+            <a href="/trust" class="nav-item">
+                <span class="nav-icon">🛡️</span><span class="nav-label">Trust</span>
+            </a>
+            <a href="/service" class="nav-item">
+                <span class="nav-icon">🎧</span><span class="nav-label">Service</span>
+            </a>
+            <a href="/profile" class="nav-item active">
+                <span class="nav-icon">👤</span><span class="nav-label">Profile</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="/userdata.js"></script>
+    <script src="/pages/profile/profile.js"></script>
+</body>
+
+</html>

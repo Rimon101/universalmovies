@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Universalmovies</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/pages/tasks/tasks.css">
+</head>
+
+<body>
+    <div class="header">
+        <a href="/home" class="back-btn">&lsaquo;</a>
+        <h1>Order</h1>
+    </div>
+
+    <div class="page-content">
+        <div class="task-summary">
+            <div class="task-count-large" id="taskCountDisplay">0/25</div>
+            <div class="task-count-label">Tasks Completed</div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="accent-bar yellow"></div>
+                <div class="stat-value" id="taskCount">0/25</div>
+                <div class="stat-label">Task Count</div>
+            </div>
+            <div class="stat-card">
+                <div class="accent-bar blue"></div>
+                <div class="stat-value" id="totalTxAmount">0.00</div>
+                <div class="stat-label">Total transaction amount</div>
+            </div>
+            <div class="stat-card">
+                <div class="accent-bar navy"></div>
+                <div class="stat-value">0.00</div>
+                <div class="stat-label">Amount frozen money</div>
+            </div>
+            <div class="stat-card">
+                <div class="accent-bar red"></div>
+                <div class="stat-value" id="todayCommission">0.00</div>
+                <div class="stat-label">Commission today</div>
+            </div>
+            <div class="stat-card">
+                <div class="accent-bar purple"></div>
+                <div class="stat-value" id="yesterdayCommission">0.00</div>
+                <div class="stat-label">Purchased commission yesterday</div>
+            </div>
+            <div class="stat-card">
+                <div class="accent-bar teal"></div>
+                <div class="stat-value">0.00</div>
+                <div class="stat-label">Cash gap between task</div>
+            </div>
+        </div>
+
+        <button class="start-task-btn" id="startTaskBtn" onclick="startTask()" style="display:none;">Start Task</button>
+        <div class="task-complete-msg" id="completeMsg">✓ Task completed successfully!</div>
+
+        <div class="ad-container" id="timerBox" style="flex-direction: column;">
+            <div class="countdown" id="countdown" style="font-size: 64px; font-weight: 700; color: #e91e63;">3</div>
+            <div class="timer-label" id="timerLabel" style="font-size: 16px; color: #888; margin-top: 8px;">Searching
+                for high-yield task...</div>
+        </div>
+
+        <div class="task-presentation" id="taskPresentation">
+            <img id="taskImage" src="" alt="Task Product">
+            <h3>Product Match Found!</h3>
+            <div class="task-details">
+                <div>Earn: <span class="val" id="taskEarn">$0.00</span></div>
+            </div>
+            <button class="btn-confirm-task" id="confirmTaskBtn" onclick="confirmTask()">Submit Order</button>
+        </div>
+
+        <div class="ad-container" id="successBox" style="display:none; flex-direction: column;">
+            <div class="success-icon" style="display:block; font-size:64px;">✅</div>
+            <div class="success-text"
+                style="display:block; font-size:24px; font-weight:700; color:#4CAF50; margin-top:12px;">Success</div>
+            <div class="redirect-label" style="display:block; font-size:13px; color:#999; margin-top:8px;">Returning in
+                <span id="countdown2">3</span>s...</div>
+        </div>
+
+        <div class="ad-container" id="adSpace" style="display:none; padding: 10px;">
+            <img id="adImage" src="" alt="Ad Space"
+                style="max-width: 100%; max-height: 260px; border-radius: 12px; object-fit: contain;">
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="/home" class="nav-item">
+            <span class="nav-icon">🏠</span><span class="nav-label">Home</span>
+        </a>
+        <a href="/tasks" class="nav-item active">
+            <span class="nav-icon">📋</span><span class="nav-label">Order</span>
+        </a>
+        <a href="/trust" class="nav-item">
+            <span class="nav-icon">🛡️</span><span class="nav-label">Trust</span>
+        </a>
+        <a href="/service" class="nav-item">
+            <span class="nav-icon">🎧</span><span class="nav-label">Service</span>
+        </a>
+        <a href="/profile" class="nav-item">
+            <span class="nav-icon">👤</span><span class="nav-label">Profile</span>
+        </a>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="/userdata.js"></script>
+    <script src="/pages/tasks/tasks.js"></script>
+</body>
+
+</html>

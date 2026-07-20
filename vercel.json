@@ -1,0 +1,46 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/admin.html", "destination": "/pages/admin/index.html", "permanent": true },
+    { "source": "/balance.html", "destination": "/pages/balance/index.html", "permanent": true },
+    { "source": "/balance", "destination": "/pages/balance/index.html", "permanent": true },
+    { "source": "/bind-wallet.html", "destination": "/pages/bind-wallet/index.html", "permanent": true },
+    { "source": "/bind-wallet", "destination": "/pages/bind-wallet/index.html", "permanent": true },
+    { "source": "/change_password.html", "destination": "/pages/change-password/index.html", "permanent": true },
+    { "source": "/change-password", "destination": "/pages/change-password/index.html", "permanent": true },
+    { "source": "/history.html", "destination": "/pages/history/index.html", "permanent": true },
+    { "source": "/history", "destination": "/pages/history/index.html", "permanent": true },
+    { "source": "/login.html", "destination": "/pages/login/index.html", "permanent": true },
+    { "source": "/profile.html", "destination": "/pages/profile/index.html", "permanent": true },
+    { "source": "/profile", "destination": "/pages/profile/index.html", "permanent": true },
+    { "source": "/profile/profile.html", "destination": "/pages/profile/index.html", "permanent": true },
+    { "source": "/recharge.html", "destination": "/pages/recharge/index.html", "permanent": true },
+    { "source": "/recharge", "destination": "/pages/recharge/index.html", "permanent": true },
+    { "source": "/register.html", "destination": "/pages/register/index.html", "permanent": true },
+    { "source": "/register", "destination": "/pages/register/index.html", "permanent": true },
+    { "source": "/service.html", "destination": "/pages/service/index.html", "permanent": true },
+    { "source": "/service", "destination": "/pages/service/index.html", "permanent": true },
+    { "source": "/tasks.html", "destination": "/pages/tasks/index.html", "permanent": true },
+    { "source": "/tasks", "destination": "/pages/tasks/index.html", "permanent": true },
+    { "source": "/trust.html", "destination": "/pages/trust/index.html", "permanent": true },
+    { "source": "/trust", "destination": "/pages/trust/index.html", "permanent": true },
+    { "source": "/withdrawal.html", "destination": "/pages/withdrawal/index.html", "permanent": true },
+    { "source": "/withdrawal", "destination": "/pages/withdrawal/index.html", "permanent": true },
+    { "source": "/home", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.html",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }]
+    },
+    {
+      "source": "/(.*)\\.js",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }]
+    },
+    {
+      "source": "/(.*)\\.css",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }]
+    }
+  ]
+}

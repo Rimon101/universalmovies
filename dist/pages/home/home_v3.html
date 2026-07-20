@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universalmovies - Universalmovies</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/pages/home/home.css">
+</head>
+
+<body>
+    <div class="main-wrapper">
+        <div class="header">
+            <h1 id="siteNameHeader">Universalmovies</h1>
+            <div class="nav-auth" id="navAuth"></div>
+        </div>
+
+        <div class="balance-section">
+            <a href="/balance" class="balance-display">
+                <div class="balance-label" id="siteNameBalance">Total Balance</div>
+                <div class="balance-amount">$0.00</div>
+                <div class="earnings-row">
+                    <div class="earning-item">
+                        <div class="earning-val" id="earnToday">$0.00</div>
+                        <div class="earning-lbl">Today's earning</div>
+                    </div>
+                    <div class="earning-item">
+                        <div class="earning-val" id="earnYesterday">$0.00</div>
+                        <div class="earning-lbl">Yesterday earning</div>
+                    </div>
+                    <div class="earning-item">
+                        <div class="earning-val" id="earnTotal">$0.00</div>
+                        <div class="earning-lbl">Total earning</div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="action-buttons">
+            <a href="/recharge" class="action-btn">
+                <span class="icon">💳</span> Recharge
+            </a>
+            <a href="/withdrawal" class="action-btn">
+                <span class="icon">💰</span> Withdrawal
+            </a>
+
+            <a href="/bind-wallet" class="action-btn" id="bindBtnMain" style="display: none;">
+                <span class="icon">🔗</span> Bind Wallet
+            </a>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="bottom-notice" id="taskClosedNotice" style="display: none;">
+            <div class="warning-icon">!</div>
+            <div class="notice-text">Your task is closed, please find customer service to open it</div>
+            <a href="#" class="view-record">view record &rsaquo;</a>
+        </div>
+
+        <div class="bottom-nav">
+            <a href="/home" class="nav-item active">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Home</span>
+            </a>
+            <a href="/tasks" class="nav-item">
+                <span class="nav-icon">📋</span>
+                <span class="nav-label">Order</span>
+            </a>
+            <a href="/trust" class="nav-item">
+                <span class="nav-icon">🛡️</span>
+                <span class="nav-label">Trust</span>
+            </a>
+            <a href="/service" class="nav-item">
+                <span class="nav-icon">🎧</span>
+                <span class="nav-label">Service</span>
+            </a>
+            <a href="/profile" class="nav-item">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Profile</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="/userdata.js"></script>
+    <script src="/pages/home/home.js"></script>
+</body>
+
+</html>

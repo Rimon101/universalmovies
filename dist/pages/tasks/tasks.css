@@ -1,0 +1,92 @@
+.ad-container {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    text-align: center;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ad-placeholder { color: #bbb; font-size: 15px; }
+
+.task-summary {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    text-align: center;
+}
+.task-summary .task-count-large { font-size: 48px; font-weight: 700; color: #222; }
+.task-summary .task-count-label { font-size: 14px; color: #888; margin-top: 4px; }
+
+.start-task-btn {
+    width: 100%; padding: 16px; border: none; border-radius: 30px;
+    background: linear-gradient(135deg, #e91e63, #ff5722);
+    color: #fff; font-size: 16px; font-weight: 600; cursor: pointer;
+    margin-bottom: 20px; transition: opacity 0.2s; letter-spacing: 0.5px;
+}
+.start-task-btn:hover { opacity: 0.9; }
+.start-task-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.timer-overlay {
+    display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5); z-index: 100;
+    align-items: center; justify-content: center;
+}
+.timer-overlay.active { display: flex; }
+
+.timer-box {
+    background: #fff; border-radius: 20px; padding: 40px 50px;
+    text-align: center; box-shadow: 0 8px 32px rgba(0,0,0,0.2); min-width: 200px;
+}
+.timer-box .countdown { font-size: 64px; font-weight: 700; color: #e91e63; }
+.timer-box .timer-label { font-size: 14px; color: #888; margin-top: 8px; }
+.timer-box .success-icon { font-size: 64px; display: none; }
+.timer-box .success-text { font-size: 24px; font-weight: 700; color: #4CAF50; margin-top: 12px; display: none; }
+.timer-box .redirect-label { font-size: 13px; color: #999; margin-top: 8px; display: none; }
+
+.task-complete-msg {
+    display: none; background: #e8f5e9; border-radius: 12px;
+    padding: 16px; text-align: center; color: #2e7d32;
+    font-weight: 600; margin-bottom: 20px; font-size: 15px;
+}
+.task-complete-msg.show { display: block; }
+
+.task-presentation {
+    display: none; background: #fff; border-radius: 20px;
+    padding: 30px 20px; text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    width: 90%; max-width: 340px; margin: 0 auto 20px;
+    animation: bounceIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+@keyframes bounceIn {
+    0% { transform: scale(0.8); opacity: 0; }
+    50% { transform: scale(1.05); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+}
+.task-presentation img {
+    width: 140px; height: 140px; object-fit: cover;
+    border-radius: 12px; margin-bottom: 20px;
+    background: #f0f0f0; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.task-presentation h3 { font-size: 18px; color: #333; margin-bottom: 8px; }
+.task-presentation .task-details {
+    display: flex; justify-content: center;
+    background: #f9f9f9; padding: 12px 16px;
+    border-radius: 12px; margin-bottom: 20px; font-size: 14px;
+}
+.task-presentation .task-details .val { font-weight: 700; color: #e91e63; }
+
+.btn-confirm-task {
+    width: 100%; padding: 14px;
+    background: linear-gradient(135deg, #e91e63, #ff5722);
+    color: #fff; border: none; border-radius: 30px;
+    font-size: 16px; font-weight: 600; cursor: pointer;
+    transition: opacity 0.2s, transform 0.2s;
+}
+.btn-confirm-task:hover { opacity: 0.9; transform: translateY(-2px); }
+.btn-confirm-task:active { transform: translateY(0); }
