@@ -29,6 +29,11 @@
                         <option>Loading wallets...</option>
                     </select>
                 </div>
+                <div class="form-group">
+                    <label>Recharge Amount (USD)</label>
+                    <input type="number" id="rechargeAmount" inputmode="decimal" min="1" step="0.01"
+                        placeholder="Enter amount you are sending">
+                </div>
             </div>
 
             <div class="qr-container">
@@ -59,6 +64,9 @@
                 <p><strong>Note:</strong> Recharge processing time usually takes 5-30 minutes. If your balance is not
                     updated after 1 hour, please contact customer service.</p>
             </div>
+
+            <button id="submitRechargeBtn" class="copy-btn-inner" style="width:100%; margin-top:20px;"
+                onclick="submitRechargeRequest()">Submit Recharge Request</button>
         </div>
     </div>
 

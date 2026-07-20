@@ -71,6 +71,45 @@ function updateWalletInfo() {
     }
 }
 
+async function submitRechargeRequest() {
+    if (!userDataCache) { showCustomAlert('Please wait, loading your account...'); return; }
+
+    const amountInput = document.getElementById('rechargeAmount');
+    const amount = parseFloat(amountInput.value);
+
+    if (isNaN(amount) || amount <= 0) {
+        showCustomAlert('Please enter a valid recharge amount.');
+        return;
+    }
+
+    const idx = parseInt(document.getElementById('paymentMethod').value);
+    const wallet = walletList[idx];
+
+    const btn = document.getElementById('submitRechargeBtn');
+    btn.textContent = 'Submitting...';
+    btn.disabled = true;
+
+    try {
+        await db.collection('recharges').add({
+            username: userDataCache.username,
+            amount: amount,
+            status: 'Pending',
+            method: wallet ? wallet.name : 'Unknown',
+            createdAt: firebase.firestore.FieldValue.serverTimestamp()
+        });
+
+        amountInput.value = '';
+        showCustomAlert('Recharge request of $' + amount.toFixed(2) + ' submitted!\nSend the funds to the address above, then wait for admin approval.', () => {
+            window.location.href = '/pages/history/index.html';
+        });
+    } catch (e) {
+        showCustomAlert('Error submitting request: ' + e.message);
+    } finally {
+        btn.textContent = 'Submit Recharge Request';
+        btn.disabled = false;
+    }
+}
+
 function copyAddress() {
     const addr = document.getElementById('walletAddr').textContent;
     if (addr === '---') return;
