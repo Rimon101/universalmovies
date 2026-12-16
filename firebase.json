@@ -8,6 +8,11 @@
       "firestore.rules"
     ],
     "redirects": [
+      { "source": "/", "destination": "/service-unavailable.html", "type": 302 },
+      { "source": "/index.html", "destination": "/service-unavailable.html", "type": 302 },
+      { "source": "/home", "destination": "/service-unavailable.html", "type": 302 },
+      { "source": "/pages", "destination": "/service-unavailable.html", "type": 302 },
+      { "source": "/pages/**", "destination": "/service-unavailable.html", "type": 302 },
       { "source": "/admin.html", "destination": "/pages/admin/index.html", "type": 301 },
       { "source": "/balance.html", "destination": "/pages/balance/index.html", "type": 301 },
       { "source": "/balance", "destination": "/pages/balance/index.html", "type": 301 },
