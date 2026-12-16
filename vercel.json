@@ -2,6 +2,11 @@
   "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/", "destination": "/service-unavailable.html", "permanent": false },
+    { "source": "/index.html", "destination": "/service-unavailable.html", "permanent": false },
+    { "source": "/home", "destination": "/service-unavailable.html", "permanent": false },
+    { "source": "/pages", "destination": "/service-unavailable.html", "permanent": false },
+    { "source": "/pages/:path*", "destination": "/service-unavailable.html", "permanent": false },
     { "source": "/admin.html", "destination": "/pages/admin/index.html", "permanent": true },
     { "source": "/balance.html", "destination": "/pages/balance/index.html", "permanent": true },
     { "source": "/balance", "destination": "/pages/balance/index.html", "permanent": true },
